@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "masturbation",
+  "version": "${version}",
+  "name": "Masturbation Client",
+  "description": "A customizable client-side indicator menu and pixel-style theme editor.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.masturbation.client.MasturbationClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
